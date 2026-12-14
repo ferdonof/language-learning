@@ -1,0 +1,14 @@
+name: gitflow
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize, labeled, unlabeled, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: ferdonof/gh-mate@e9ad043970e6766e40887267fa5a3c68e38c76a0
