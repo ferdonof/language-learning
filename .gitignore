@@ -1,0 +1,14 @@
+/target
+.env
+*.db
+*.db-*
+vault/
+.codegraph/
+# Local AI runtime state
+.atl/
+__pycache__/
+/dist
+
+# Local backup of a git directory
+.git-back/
+.idea
