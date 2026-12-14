@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 - 2026-12-14
+
+### Other
+- chore/rename-readme-title (#3)
+
 ## 0.2.1 - 2026-12-14
 
 ### Other
