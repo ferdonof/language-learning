@@ -1,0 +1,506 @@
+{
+ "qwen3:8b": {
+  "think_off": [
+   {
+    "case": "grammar-basic",
+    "think": false,
+    "wall_s": 4.2,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 191,
+    "tok_per_s": 45.8,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Great point! Let's explore why Kafka might be a better fit.\",\n  \"corrections\": [\n    {\n      \"original\": \"I am agree with you\",\n      \"corrected\": \"I agree with you\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The phrase 'I am agree' is incorrect. The correct form is 'I agree'.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"original\": \"thinking to use\",\n      \"corrected\": \"thinking of using\",\n      \"category\": \"grammar\",\n      \"explanation\": \"'Thinking to use' is not natural. The correct phrasing is 'thinking of using'.\",\n      \"severity\": \"medium\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"What specific features of Kafka are you considering?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "past-simple",
+    "think": false,
+    "wall_s": 4.0,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 180,
+    "tok_per_s": 45.7,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Great to hear! Let me check your text.\",\n  \"corrections\": [\n    {\n      \"original\": \"Yesterday I have deployed\",\n      \"corrected\": \"Yesterday I deployed\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The past simple tense is needed for completed actions in the past.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"original\": \"it have worked fine\",\n      \"corrected\": \"it worked fine\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The subject 'it' requires the verb 'worked' in the past simple tense.\",\n      \"severity\": \"high\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Did you use any specific tools or processes for deployment?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "verb-patterns",
+    "think": false,
+    "wall_s": 4.3,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 198,
+    "tok_per_s": 46.1,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Great start! Let's refine the phrasing for naturalness.\",\n  \"corrections\": [\n    {\n      \"original\": \"He explained me the problem\",\n      \"corrected\": \"He explained the problem to me\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The phrasing 'explained me' is incorrect; the correct structure is 'explained to me'.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"original\": \"I discussed about the migration\",\n      \"corrected\": \"I discussed the migration\",\n      \"category\": \"grammar\",\n      \"explanation\": \"'Discussed about' is not natural; the correct phrasing is 'discussed the'.\",\n      \"severity\": \"high\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like to practice using 'discuss' in different contexts?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "false-friends",
+    "think": false,
+    "wall_s": 4.5,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 204,
+    "tok_per_s": 45.9,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Great start! Let's refine your sentence for naturalness and grammar.\",\n  \"corrections\": [\n    {\n      \"original\": \"I assisted to the meeting\",\n      \"corrected\": \"I attended the meeting\",\n      \"category\": \"grammar\",\n      \"explanation\": \"‘Assisted to’ is incorrect; ‘attended’ is the correct verb for participating in a meeting.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"original\": \"gave me an advice\",\n      \"corrected\": \"gave me some advice\",\n      \"category\": \"grammar\",\n      \"explanation\": \"‘Advice’ is uncountable, so it should be ‘some advice’ rather than ‘an advice’.\",\n      \"severity\": \"high\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like to practice using ‘advice’ in a different sentence?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "technical",
+    "think": false,
+    "wall_s": 3.4,
+    "load_s": 0.0,
+    "prompt_s": 0.1,
+    "eval_tokens": 148,
+    "tok_per_s": 45.5,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 1,
+     "grounded": 1,
+     "expected": 2,
+     "found": 1,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"That's a common approach. Splitting a monolith into microservices can significantly improve deployment speed and scalability.\",\n  \"corrections\": [\n    {\n      \"original\": \"the deploys was very slow\",\n      \"corrected\": \"deployments were very slow\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The verb 'deploy' should be plural 'deployments' and the tense should be past 'were' instead of 'was'.\",\n      \"severity\": \"high\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Did you face any specific challenges during the migration to microservices?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "clean-text",
+    "think": false,
+    "wall_s": 1.6,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 69,
+    "tok_per_s": 46.0,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 0,
+     "grounded": 0,
+     "expected": 0,
+     "found": 0,
+     "max_ok": true,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your sentence is clear and grammatically correct. It effectively communicates the decision to delay the release.\",\n  \"corrections\": [],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like to make the sentence more formal or more casual for a specific audience?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "stiff-but-correct",
+    "think": false,
+    "wall_s": 3.9,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 177,
+    "tok_per_s": 45.3,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 1,
+     "grounded": 1,
+     "expected": 0,
+     "found": 0,
+     "no_hard_ok": true,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your message is clear and professional. Let me know your proposal details.\",\n  \"corrections\": [\n    {\n      \"original\": \"I would like to make a proposal regarding the manner in which we conduct our code reviews.\",\n      \"corrected\": \"I would like to propose a change in the way we conduct our code reviews.\",\n      \"category\": \"naturalness\",\n      \"explanation\": \"The phrasing is correct but slightly unnatural. A more natural way to express this is to use 'propose a change in the way' instead of 'make a proposal regarding the manner in which'.\",\n      \"severity\": \"low\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"What specific changes would you like to propose for our code review process?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "saturation",
+    "think": false,
+    "wall_s": 4.5,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 199,
+    "tok_per_s": 45.0,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 1,
+     "max_ok": true,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your text is mostly clear, but there are a few naturalness improvements.\",\n  \"corrections\": [\n    {\n      \"original\": \"Me and my team is working in a project\",\n      \"corrected\": \"My team and I are working on a project\",\n      \"category\": \"grammar\",\n      \"explanation\": \"Subject-verb agreement and natural phrasing are improved for clarity and correctness in English.\",\n      \"severity\": \"medium\"\n    },\n    {\n      \"original\": \"the clients is complaining\",\n      \"corrected\": \"the clients are complaining\",\n      \"category\": \"grammar\",\n      \"explanation\": \"Subject-verb agreement is corrected for plural subject 'clients'.\",\n      \"severity\": \"medium\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like to practice expressing similar ideas in more formal or professional English?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "conversation",
+    "think": false,
+    "wall_s": 1.3,
+    "load_s": 0.0,
+    "prompt_s": 0.1,
+    "eval_tokens": 52,
+    "tok_per_s": 46.0,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 0,
+     "grounded": 0,
+     "expected": 0,
+     "found": 0,
+     "max_ok": true,
+     "reply_len_ok": true,
+     "question_ok": true,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"That sounds great! What did you do over the weekend?\",\n  \"corrections\": [],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Did you have a good time?\",\n  \"memory_candidates\": []\n}"
+   }
+  ],
+  "think_on": [
+   {
+    "case": "grammar-basic",
+    "think": true,
+    "wall_s": 8.2,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 371,
+    "tok_per_s": 45.5,
+    "thinking_chars": 942,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n\n\"reply\": \"Your sentence is mostly clear. Let's refine it for naturalness.\",\n\"corrections\": [\n    {\"original\": \"I am agree\", \"corrected\": \"I agree\", \"category\": \"grammar\", \"explanation\": \"Remove 'am' after 'I' with linking verbs like 'agree'.\",\n    \"severity\": \"high\"},\n    {\"original\": \"thinking to use\", \"corrected\": \"thinking about using\", \"category\": \"naturalness\", \"explanation\": \"Gerund form is more natural here.\",\n    \"severity\": \"medium\"}\n],\n\"vocabulary\": [],\n\"follow_up_question\": \"What advantages do you see in using Kafka over the current architecture?\",\n\"memory_candidates\": []\n}"
+   },
+   {
+    "case": "past-simple",
+    "think": true,
+    "wall_s": 7.2,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 321,
+    "tok_per_s": 45.2,
+    "thinking_chars": 769,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n\n\"reply\": \"Your sentence needs past tense for completed actions. Try: 'Yesterday I deployed the service and it worked fine.'\",\n\"corrections\": [\n{\"original\": \"have deployed\", \"corrected\": \"deployed\", \"category\": \"grammar\", \"explanation\": \"Past tense needed for completed action yesterday.\",\n\"severity\": \"high\"},\n{\"original\": \"it have worked\", \"corrected\": \"it worked\", \"category\": \"grammar\", \"explanation\": \"Subject-verb agreement in past tense.\",\n\"severity\": \"high\"}\n],\n\"vocabulary\": [],\n\"follow_up_question\": \"Did you use any specific deployment tools or processes?\",\n\"memory_candidates\": []\n}"
+   },
+   {
+    "case": "verb-patterns",
+    "think": true,
+    "wall_s": 6.6,
+    "load_s": 0.0,
+    "prompt_s": 0.0,
+    "eval_tokens": 294,
+    "tok_per_s": 45.0,
+    "thinking_chars": 867,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 1,
+     "grounded": 1,
+     "expected": 2,
+     "found": 1,
+     "spanish_leak": false
+    },
+    "output": "{\"reply\":\"Your sentence is mostly clear but has two key grammar issues. Let me show you the improved version.\",\"corrections\":[{\"original\":\"explained me\",\"corrected\":\"explained to me\",\"category\":\"grammar\",\"explanation\":\"'Explain' requires 'to' before the indirect object.\",\"severity\": \"high\"}],\"vocabulary\":[],\"follow_up_question\":\"Could you tell me more about the migration challenges you discussed?\",\"memory_candidates\":[\n\"explained to me\",\"discussed the migration\"]}"
+   }
+  ]
+ },
+ "qwen3:14b": {
+  "think_off": [
+   {
+    "case": "grammar-basic",
+    "think": false,
+    "wall_s": 17.3,
+    "load_s": 0.0,
+    "prompt_s": 0.5,
+    "eval_tokens": 220,
+    "tok_per_s": 13.2,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your sentence is mostly clear, but there are a few small corrections to make it more natural.\",\n  \"corrections\": [\n    {\n      \"original\": \"I am agree with you\",\n      \"corrected\": \"I agree with you\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The verb 'agree' is used without 'am' in this context because it's a linking verb that doesn't require a subject complement with 'am'.\",\n      \"severity\": \"medium\"\n    },\n    {\n      \"original\": \"I'm thinking to use Kafka instead\",\n      \"corrected\": \"I'm thinking of using Kafka instead\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The phrase 'thinking of using' is more natural than 'thinking to use' in this context.\",\n      \"severity\": \"low\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Can you explain why you're considering Kafka for this project?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "past-simple",
+    "think": false,
+    "wall_s": 16.8,
+    "load_s": 0.0,
+    "prompt_s": 0.5,
+    "eval_tokens": 203,
+    "tok_per_s": 12.5,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your sentence has a few grammar errors. Let me help you improve it.\",\n  \"corrections\": [\n    {\n      \"original\": \"Yesterday I have deployed the service\",\n      \"corrected\": \"Yesterday I deployed the service\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The past perfect tense is not needed here because the action happened in the past and is completed.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"original\": \"it have worked fine\",\n      \"corrected\": \"it worked fine\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The subject 'it' requires the singular verb 'worked' instead of 'have worked'.\",\n      \"severity\": \"high\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like to know how to correctly use past tenses in English?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "verb-patterns",
+    "think": false,
+    "wall_s": 19.0,
+    "load_s": 0.0,
+    "prompt_s": 0.8,
+    "eval_tokens": 206,
+    "tok_per_s": 11.3,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your sentence is almost correct, but there are a few small improvements we can make. Let me show you.\",\n  \"corrections\": [\n    {\n      \"original\": \"He explained me the problem\",\n      \"corrected\": \"He explained the problem to me\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The verb 'explain' is followed by 'to' when indicating the recipient of the explanation.\",\n      \"severity\": \"medium\"\n    },\n    {\n      \"original\": \"I discussed about the migration\",\n      \"corrected\": \"I discussed the migration\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The verb 'discuss' is not followed by 'about' when referring to a topic.\",\n      \"severity\": \"medium\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like me to help you with any other sentences?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "false-friends",
+    "think": false,
+    "wall_s": 21.1,
+    "load_s": 0.0,
+    "prompt_s": 0.7,
+    "eval_tokens": 224,
+    "tok_per_s": 11.0,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your sentence is almost correct, but there are a few small improvements we can make. Let me show you.\",\n  \"corrections\": [\n    {\n      \"original\": \"I assisted to the meeting\",\n      \"corrected\": \"I attended the meeting\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The verb 'assist' is not used with 'to' in this context. 'Attend' is the correct verb to use here.\",\n      \"severity\": \"medium\"\n    },\n    {\n      \"original\": \"the manager gave me an advice\",\n      \"corrected\": \"the manager gave me advice\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The word 'advice' is uncountable, so we don't use 'an' before it.\",\n      \"severity\": \"medium\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like to know more about the difference between countable and uncountable nouns?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "technical",
+    "think": false,
+    "wall_s": 19.2,
+    "load_s": 0.0,
+    "prompt_s": 0.7,
+    "eval_tokens": 218,
+    "tok_per_s": 11.8,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your message is clear, but there are a few small improvements we can make. Let me take a look.\",\n  \"corrections\": [\n    {\n      \"original\": \"we split it in microservices\",\n      \"corrected\": \"we split it into microservices\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The preposition 'into' is more appropriate here than 'in'.\",\n      \"severity\": \"low\"\n    },\n    {\n      \"original\": \"the deploys was very slow\",\n      \"corrected\": \"the deploys were very slow\",\n      \"category\": \"grammar\",\n      \"explanation\": \"The subject 'deploys' is plural, so the verb should be 'were' instead of 'was'.\",\n      \"severity\": \"low\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Can you explain what specific challenges you faced with the monolith that made the transition to microservices necessary?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "clean-text",
+    "think": false,
+    "wall_s": 14.6,
+    "load_s": 0.0,
+    "prompt_s": 0.7,
+    "eval_tokens": 157,
+    "tok_per_s": 11.3,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 1,
+     "grounded": 1,
+     "expected": 0,
+     "found": 0,
+     "max_ok": false,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your sentence is mostly correct, but there's a small improvement we can make. Let me show you.\",\n  \"corrections\": [\n    {\n      \"original\": \"until the integration tests are stable\",\n      \"corrected\": \"until the integration tests become stable\",\n      \"category\": \"grammar\",\n      \"explanation\": \"Using 'become' is more natural in this context than 'are' when referring to a future state of something that is not yet stable.\",\n      \"severity\": \"low\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like to know why 'become' is more natural than 'are' in this context?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "stiff-but-correct",
+    "think": false,
+    "wall_s": 23.3,
+    "load_s": 0.0,
+    "prompt_s": 0.8,
+    "eval_tokens": 228,
+    "tok_per_s": 10.2,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 0,
+     "found": 0,
+     "no_hard_ok": true,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your sentence is clear and well-structured. Let's look at a few small improvements to make it even more natural.\",\n  \"corrections\": [\n    {\n      \"original\": \"the manner in which we conduct our code reviews\",\n      \"corrected\": \"how we conduct our code reviews\",\n      \"category\": \"naturalness\",\n      \"explanation\": \"Using 'how' instead of 'the manner in which' makes the sentence more concise and natural in English.\",\n      \"severity\": \"low\"\n    },\n    {\n      \"original\": \"I would like to make a proposal regarding\",\n      \"corrected\": \"I would like to propose\",\n      \"category\": \"naturalness\",\n      \"explanation\": \"Saying 'I would like to propose' is more direct and commonly used in professional contexts.\",\n      \"severity\": \"low\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Would you like to refine your proposal further or discuss how to present it to your team?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "saturation",
+    "think": false,
+    "wall_s": 29.4,
+    "load_s": 0.0,
+    "prompt_s": 0.4,
+    "eval_tokens": 273,
+    "tok_per_s": 9.4,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 3,
+     "grounded": 3,
+     "expected": 2,
+     "found": 2,
+     "max_ok": true,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"Your text has a few grammar and naturalness issues. Let me help you improve it.\",\n  \"corrections\": [\n    {\n      \"original\": \"Me and my team is working\",\n      \"corrected\": \"My team and I have been working\",\n      \"category\": \"grammar\",\n      \"explanation\": \"Subject-verb agreement and natural phrasing require 'My team and I' and 'have been working' for past continuous tense.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"original\": \"since three months\",\n      \"corrected\": \"for three months\",\n      \"category\": \"grammar\",\n      \"explanation\": \"'For' is used with durations, while 'since' is used with specific points in time.\",\n      \"severity\": \"medium\"\n    },\n    {\n      \"original\": \"the clients is complaining\",\n      \"corrected\": \"the clients are complaining\",\n      \"category\": \"grammar\",\n      \"explanation\": \"Subject-verb agreement requires 'are' for plural subject 'clients'.\",\n      \"severity\": \"high\"\n    }\n  ],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"Can you explain what kind of performance issues you're facing with the project?\",\n  \"memory_candidates\": []\n}"
+   },
+   {
+    "case": "conversation",
+    "think": false,
+    "wall_s": 6.2,
+    "load_s": 0.0,
+    "prompt_s": 0.7,
+    "eval_tokens": 53,
+    "tok_per_s": 9.6,
+    "thinking_chars": 0,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 0,
+     "grounded": 0,
+     "expected": 0,
+     "found": 0,
+     "max_ok": true,
+     "reply_len_ok": true,
+     "question_ok": true,
+     "spanish_leak": false
+    },
+    "output": "{\n  \"reply\": \"That sounds great! What did you do over the weekend?\",\n  \"corrections\": [],\n  \"vocabulary\": [],\n  \"follow_up_question\": \"What did you do over the weekend?\",\n  \"memory_candidates\": []\n}"
+   }
+  ],
+  "think_on": [
+   {
+    "case": "grammar-basic",
+    "think": true,
+    "wall_s": 52.3,
+    "load_s": 0.0,
+    "prompt_s": 0.9,
+    "eval_tokens": 451,
+    "tok_per_s": 8.8,
+    "thinking_chars": 1389,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\"reply\":\"Your sentence is mostly clear, but there are a few improvements. Let me show you how to make it more natural.\",\"corrections\":[{\"original\":\"I am agree\",\"corrected\":\"I agree\",\"category\":\"grammar\",\"explanation\":\"'Agree' is an intransitive verb here; no object is needed.\",\"severity\": \"high\"},{\"original\":\"thinking to use\",\"corrected\":\"thinking of using\",\"category\":\"naturalness\",\"explanation\":\"'Thinking of using' is more natural in this context.\",\"severity\": \"medium\"}],\"vocabulary\":[],\"follow_up_question\":\"Could you explain why you're considering Kafka for this architecture?\",\"memory_candidates\":[]}"
+   },
+   {
+    "case": "past-simple",
+    "think": true,
+    "wall_s": 54.0,
+    "load_s": 0.0,
+    "prompt_s": 0.9,
+    "eval_tokens": 450,
+    "tok_per_s": 8.5,
+    "thinking_chars": 1368,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\"reply\":\"Your text has a few grammar issues. Let me show you the corrected version and explain.\",\"corrections\":[{\"original\":\"Yesterday I have deployed the service\",\"corrected\":\"Yesterday I deployed the service\",\"category\":\"grammar\",\"explanation\":\"Use simple past tense with specific past time references like 'yesterday'.\",\"severity\": \"high\"},{\"original\":\"it have worked fine\",\"corrected\":\"it has worked fine\",\"category\":\"grammar\",\"explanation\":\"Subject-verb agreement: singular subject 'it' needs singular verb 'has'.\",\"severity\": \"high\"}],\"vocabulary\":[],\"follow_up_question\":\"Could you share more context about this deployment?\",\"memory_candidates\":[ \"deployed\", \"has worked\" ]}"
+   },
+   {
+    "case": "verb-patterns",
+    "think": true,
+    "wall_s": 47.1,
+    "load_s": 0.0,
+    "prompt_s": 1.2,
+    "eval_tokens": 350,
+    "tok_per_s": 7.6,
+    "thinking_chars": 814,
+    "eval": {
+     "json": true,
+     "schema": true,
+     "n_corrections": 2,
+     "grounded": 2,
+     "expected": 2,
+     "found": 2,
+     "spanish_leak": false
+    },
+    "output": "{\"reply\": \"Your sentence has two small errors. Let me show you how to improve it.\", \"corrections\": [{\"original\": \"He explained me the problem\", \"corrected\": \"He explained the problem to me\", \"category\": \"grammar\", \"explanation\": \"The verb 'explain' requires the preposition 'to' when followed by a direct object.\",\"severity\": \"high\"},{\"original\": \"I discussed about the migration\", \"corrected\": \"I discussed the migration\", \"category\": \"grammar\", \"explanation\": \"The verb 'discuss' does not require the preposition 'about' when followed by a direct object.\",\"severity\": \"high\"}],\"vocabulary\": [],\"follow_up_question\": \"Are you working on any technical documentation that requires precise language?\",\"memory_candidates\": []}"
+   }
+  ]
+ }
+}

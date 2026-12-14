@@ -1,0 +1,23 @@
+{
+  "correction_mode": "coaching",
+  "cases": [
+    {"id": "grammar-basic", "mode": "writing", "input": "I am agree with you about the architecture, but I'm thinking to use Kafka instead.",
+     "expect_errors": [["am agree"], ["thinking to use"]]},
+    {"id": "past-simple", "mode": "writing", "input": "Yesterday I have deployed the service and it have worked fine.",
+     "expect_errors": [["have deployed"], ["it have", "have worked"]]},
+    {"id": "verb-patterns", "mode": "writing", "input": "He explained me the problem and I discussed about the migration.",
+     "expect_errors": [["explained me"], ["discussed about"]]},
+    {"id": "false-friends", "mode": "writing", "input": "I assisted to the meeting and the manager gave me an advice.",
+     "expect_errors": [["assisted to"], ["an advice"]]},
+    {"id": "technical", "mode": "technical", "input": "In my last job we had a monolith and we split it in microservices because the deploys was very slow.",
+     "expect_errors": [["split it in"], ["deploys was"]]},
+    {"id": "clean-text", "mode": "writing", "input": "We decided to postpone the release until the integration tests are stable.",
+     "expect_errors": [], "max_corrections": 0},
+    {"id": "stiff-but-correct", "mode": "writing", "input": "I would like to make a proposal regarding the manner in which we conduct our code reviews.",
+     "expect_errors": [], "no_hard_errors": true},
+    {"id": "saturation", "mode": "writing", "input": "Me and my team is working in a project since three months, we have many problems with the performance, and the clients is complaining.",
+     "expect_errors": [["is working", "team is"], ["since three months"]], "max_corrections": 3},
+    {"id": "conversation", "mode": "conversation", "input": "Let's talk about my weekend.",
+     "expect_errors": [], "max_corrections": 0, "max_reply_words": 60, "needs_question": true}
+  ]
+}

@@ -1,0 +1,6 @@
+# Pinned engines for the audio worker (Python 3.13: kokoro-onnx does not support 3.14 yet).
+faster-whisper==1.2.1
+kokoro-onnx==0.6.1
+soundfile==0.14.0
+# faster-whisper 1.2.1 calls a PyAV option that PyAV 19 removed.
+av>=14,<16

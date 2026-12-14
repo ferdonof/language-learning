@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "id": "incident-update",
+      "title": "Incident update",
+      "prompt": "Write a message of 80 to 120 words to your team about a production incident you handled: what happened, how you fixed it and what you will change."
+    },
+    {
+      "id": "architecture-opinion",
+      "title": "Architecture opinion",
+      "prompt": "In 80 to 120 words, explain whether you would choose a monolith or microservices for a new product, and why."
+    },
+    {
+      "id": "remote-collaboration",
+      "title": "Remote collaboration",
+      "prompt": "In 80 to 120 words, describe how you usually work with colleagues who are in different time zones."
+    }
+  ]
+}

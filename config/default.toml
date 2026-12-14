@@ -1,0 +1,52 @@
+# English Learning Agent configuration.
+# Unknown sections (audio, stt, tts, ...) are ignored until those features exist.
+
+[app]
+language = "en"
+default_tutor = "conversation"
+correction_mode = "coaching"
+
+[llm]
+provider = "ollama"
+base_url = "http://127.0.0.1:11434"
+# Chosen by benchmark, see docs/decisions/0001-model-benchmark.md. List yours with `english-agent models`.
+model = "qwen3:8b"
+request_timeout_seconds = 180
+temperature = 0.3
+# Thinking mode: 2-6x slower for little gain in the benchmark.
+think = false
+num_ctx = 8192
+
+[backup]
+# Retention for `english-agent backup` (database snapshots, vault backups) and log files.
+keep_db = 10
+keep_vault = 20
+log_days = 14
+
+[audio]
+# Voice input/output. Run `english-agent audio install` once (about 1 GB), then set enabled = true.
+enabled = false
+# Python of the speech environment; empty uses the one created by `audio install`.
+python = ""
+stt_model = "small.en"        # faster-whisper model, runs on the CPU
+tts_voice = "af_heart"        # Kokoro voice
+tts_speed = 1.0               # 0.5 to 2.0
+# Source and sink names from `english-agent audio devices`; empty is the system default.
+input_device = ""
+output_device = ""
+max_record_seconds = 120
+speak_replies = false         # read every tutor reply aloud
+# "text": dictate, review the transcript and send it yourself. "speech": dictate, it is sent at once and
+# the reply is read aloud. Switch in the TUI with F7.
+voice_mode = "text"
+# Hold to record, release to transcribe: "right_ctrl" or "f5". Needs a terminal with the kitty keyboard
+# protocol (kitty, Ghostty, foot, recent Alacritty, WezTerm); elsewhere F5 only toggles.
+push_to_talk_key = "right_ctrl"
+request_timeout_seconds = 120
+
+[memory]
+# Empty uses ~/.local/share/english-agent/english-agent.sqlite3
+database_path = ""
+# Obsidian vault for long-term memory. Create it with `english-agent memory init` (new or empty folder only).
+# Empty disables memory.
+vault_path = "~/Documents/Obsidian/English-Learning"
