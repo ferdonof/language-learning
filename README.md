@@ -1,4 +1,4 @@
-# English Learning Agent
+# Language Learning
 
 Local, terminal-first English tutor (Rust + Ratatui, Ollama, Obsidian memory).
 Full specification: [docs/spec-v2.md](docs/spec-v2.md).
