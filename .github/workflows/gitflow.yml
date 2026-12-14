@@ -11,4 +11,4 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: ferdonof/gh-mate@e9ad043970e6766e40887267fa5a3c68e38c76a0
+      - uses: ferdonof/gh-mate@7e8aaee70dbfcf17eb9b0f976e09a4e531c21343
